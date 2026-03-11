@@ -1,1 +1,1 @@
-https://bangladesh-map.vercel.app/
+https://bangladesh-map-visual.vercel.app/

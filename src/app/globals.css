@@ -1,24 +1,48 @@
 @import "tailwindcss";
 
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
 body {
-  font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #050810;
+    color: #fff;
+    font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
 }
 
-/* map style */
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.22);
+}
+
+/* Firefox scrollbar */
+* {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.12) transparent;
+}
+
+/* SVG map paths — all hover/fill logic is handled via React inline styles */
 svg path {
-  cursor: pointer;
-  transition:
-    fill 0.3s ease,
-    stroke 0.3s ease;
-}
-
-svg path:hover {
-  fill: #ffd8a8 !important;
-  stroke: #ffffff;
-  stroke-width: 2px;
-}
-
-svg path:hover + text {
-  fill: #000000;
-  font-weight: bold;
+    cursor: pointer;
 }
